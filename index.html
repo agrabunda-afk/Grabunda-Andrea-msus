@@ -1,0 +1,386 @@
+
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grabikop | Iskopi i priprema terena</title>
+  <meta name="description" content="Grabikop - iskopi bagerom, priprema terena, temelji, septičke jame, bazeni. Pula i Istra (30 km)." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">GRABIKOP</a>
+
+      <nav class="nav">
+       <a href="#projekt">Projekt</a>
+       <a href="#tekst">Tekst – Figma</a>
+       <a href="#slika">Slika – GIMP</a>
+       <a href="#grafika">Grafika – Inkscape</a>
+       <a href="#zvuk">Zvuk – Audacity</a>
+       <a href="#video">Video – OBS + DaVinci</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+     <div class="container hero-inner">
+     <div class="hero-text">
+       <h1>Grabunđa Andrea - Projekt iz kolegija Multimedijalni sustavi</h1>
+       <p>
+        Ova stranica je izrađena u sklopu kolegija Multimedijalni sustavi. Kao temu projekta odabrao sam svoj obrt
+        <strong>Grabikop – iskopi i priprema terena</strong> te kroz različite alate prikazao izradu multimedijskog paketa
+        (tekst, slika, grafika, zvuk i video) uz opis koraka i sve vezano uz vlastiti obrt.
+       </p>
+          
+
+        
+
+    <section id="projekt" class="section">
+      <div class="container">
+       <h2>Projekt – pregled</h2>
+
+        <p>
+          Cilj projektnog zadatka je izraditi prezentacijski paket za odabrani proizvod/uslugu koristeći multimedijske alate
+          te opisati postupak izrade svakog elementa. U nastavku su prikazane sekcije koje pokrivaju sve tražene elemente.
+        </p>
+
+      <div class="grid">
+        <article class="card">
+          <h3>Tekst – HTML/CSS + Figma</h3>
+          <p>Oblikovanje teksta na webu (HTML/CSS) u VS Codeu i izrada jednostavnog dizajna u Figmi.</p>
+        </article>
+
+        <article class="card">
+          <h3>Slika – GIMP</h3>
+          <p>Obrada fotografije (rezanje, kontrast/boje, priprema za web).</p>
+        </article>
+
+        <article class="card">
+         <h3>Grafika – Inkscape</h3>
+         <p>Izrada vektorske grafike (logo/ikona) i export u SVG/PNG formatu.</p>
+        </article>
+
+        <article class="card">
+          <h3>Zvuk – Audacity</h3>
+          <p>Snimanje i obrada audio zapisa </p>
+        </article>
+
+        <article class="card">
+          <h3>Video – OBS + DaVinci</h3>
+           <p>Snimanje videa/ekrana u OBS-u i montaža u DaVinci Resolve (rezanje, naslov, export MP4).</p>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tekst" class="section">
+  <div class="container">
+
+    <h2>Tekst – HTML/CSS + Figma</h2>
+
+    <p>
+      U ovoj sekciji prikazan je dizajn izrađen u alatu <strong>Figma</strong>.
+      Dizajn se sastoji od tri framea : Početna, Grafika i Galerija.
+      Svaki frame koncipiran je tako da predstavlja jednu logičnu cjelinu web stranice,
+      a navigacijska traka (navbar) izrađena je kao komponenta koja se ponavlja.
+    </p>
+
+    <p>
+      Figma dizajn poslužio je kao vizualna osnova za izradu HTML/CSS stranice:
+      planiranje strukture, rasporeda elemenata, tipografije i osnovnih stilova.
+    </p>
+
+    <div class="card">
+      <h3>Početna – Figma</h3>
+      <p>
+        Prvi frame je dizajniran kao početna sekcija stranice – s naslovom, kratkim
+        uvodnim tekstom i karticama za svaki multimedijski element.
+      </p>
+      <img src="Grabikop_Home.png" width="400px" height="600px" alt="Figma - Početna">
+    </div>
+
+    <div class="card">
+      <h3>Grafika – Figma</h3>
+      <p>
+        Drugi frame sadrži izgled sekcije posvećene grafičkom sadržaju (npr. Inkscape),
+        gdje su raspoređeni tekst i vizualni prikazi elemenata.
+      </p>
+      <img src="Grabikop_grafika.png" width="400px" height="600px" alt="Figma - grafika">
+    </div>
+
+    <div class="card">
+      <h3>Galerija – Figma</h3>
+      <p>
+        Treći frame prikazuje obrađenu fotografiju bagera izrađenu u programu GIMP, koja služi kao vizualni
+        primjer obrade slike u sklopu multimedijskog projekta.
+      </p>
+      <img src="Grabikop_galerija.png" width="400px" height="600px" alt="Figma - galerija">
+    </div>
+
+    <p>
+      U radu s Figma alatom koristio sam sljedeće korake:
+    </p>
+    <p>
+      Postavio sam dimenzije framea na 1440 × 2500 px kako bi dizajn bio prilagođen
+      desktop prikazu web stranice.
+    </p>
+
+    <p>
+      Izradio sam navigacijsku traku (navbar) s nazivom obrta i poveznicama na glavne
+      sekcije stranice te je pretvorio u komponentu radi lakšeg ponavljanja i
+      održavanja dizajna.
+    </p>
+
+    <p>
+      Duplicirao sam početni frame za ostale sekcije stranice, pri čemu je zadržana
+      ista struktura i vizualna dosljednost.
+    </p>
+
+    <p>
+      Vodio sam računa o poravnavanju elemenata i razmacima između teksta i ostalih
+      sadržaja kako bi dizajn bio pregledan i čitljiv.
+    </p>
+
+    <p>
+      Organizirao sam tipografiju i hijerarhiju teksta korištenjem različitih veličina
+      i debljina fonta za naslove i opisni tekst.
+    </p>
+
+    <p>
+      Dizajn izrađen u Figmi korišten je kao vizualna osnova za kasniju izradu web
+      stranice u HTML-u i CSS-u.
+    </p>
+
+    <p>
+      U radu u Visual Studio Codeu koristio sam sljedeće postupke i elemente:
+    </p>
+
+    <p>
+      Stranicu sam strukturirao pomoću HTML sekcija kako bi sadržaj bio logički
+      podijeljen na cjeline.
+    </p>
+
+    <p>
+      Koristio sam naslove i podnaslove pomoću oznaka h1, h2 i h3 kako bih definirao
+      hijerarhiju teksta i istaknuo najvažnije dijelove sadržaja.
+    </p>
+
+    <p>
+      Tekstualni sadržaj unosio sam pomoću paragrafa, pri čemu sam vodio računa o
+      čitljivosti i razmacima između elemenata.
+    </p>
+
+    <p>
+      Za organizaciju sadržaja koristio sam div elemente i kontejnere, čime sam
+      olakšao raspored elemenata i njihovo stiliziranje.
+    </p>
+
+    <p>
+      U projektu su korištene liste pomoću oznaka li za prikaz nabrajanja unutar
+      tekstualnog sadržaja.
+    </p>
+
+    <p>
+      U HTML kodu definirani su izvori za slike i video zapise pomoću source i img
+      elemenata, čime su multimedijski sadržaji pravilno povezani sa stranicom.
+    </p>
+
+    <p>
+      CSS je korišten za oblikovanje teksta, uključujući definiranje veličine fonta
+      za naslove i podnaslove, razmake, poravnanja i opći vizualni stil stranice.
+    </p>
+
+    <p>
+      Korištene su klase za pojedine elemente kako bi se omogućilo precizno
+      stiliziranje i lakše održavanje koda.
+    </p>
+<p>
+  Za dodatni uvid u dizajn i cjelokupni Figma zadatak odrađen pod vježbama,
+  dostupan je i izvorni Figma dokument na sljedećoj poveznici:
+</p>
+
+<p>
+  🔗
+  <a href="https://www.figma.com/design/TIT7zt4NZEcyidZZkaJTTG/Grabunda_Andrea_Figma_zadatak"
+     target="_blank" rel="noopener noreferrer">
+    Figma projekt – Grabunda Andrea
+  </a>
+</p>
+
+  </div>
+</section>
+
+ <section id="slika" class="section">
+      <div class="container">
+        <h2>Slika-GIMP</h2>
+        
+
+        <div class="gallery-single">
+  <img src="bager.jpeg" alt="Iskop bagerom – Grabikop">
+  <p class="muted">Obrađena fotografija bagera (GIMP)</p>
+  <p class="image-description">
+    Fotografija je obrađena u programu <strong>GIMP</strong>. Prvo je izvršeno kadriranje slike kako bi se uklonili
+    nepotrebni dijelovi pozadine i naglasio glavni objekt – bager u radu.Napravljena je kopija osnovnog sloja kako bi 
+    originalna slika ostala sačuvana. Zatim je korišten alat <em>Levels</em> za poboljšanje kontrasta i vidljivost
+    detalja. Lagano je pojačana crvena boja bagera pomoću alata Hue–Saturation kako bi bager bio izraženiji.
+    Po potrebi je dodatno prilagođena svjetlina i kontrast slike. Slika je potom blago izoštrena pomoću filtra
+    <em>Unsharp Mask</em>. Na kraju je slika skalirana na širinu od 1400 px i izvezena u JPG formatu,
+    optimiziranom za web prikaz.
+  </p>
+</div>
+
+      </div>
+    </section>
+
+
+   <section id="grafika" class="section alt">
+  <div class="container">
+    <h2>Grafika-Inkscape</h2>
+
+   
+    <div class="card">
+      <h3>Vektorska grafika (Inkscape)</h3>
+      <p>
+        Za ovaj dio projekta izrađena je vektorska grafika korištenjem programa Inkscape.
+        Bitmap fotografija bagera pretvorena je u vektorski obris pomoću alata Trace Bitmap,
+        a zatim je korištena maska (clip) kako bi se ispuna prikazivala unutar oblika objekta.
+      </p>
+    </div>
+
+    
+    <div class="grafika-images">
+      <img src="bager2.jpeg" alt="Originalna fotografija bagera – Grabikop">
+      <img src="bager-vektor.png" alt="Vektorski obris bagera izrađen u Inkscapeu">
+    </div>
+<div class="card grafika-opis">
+  <h3>Opis postupka izrade vektorske grafike</h3>
+  <p>
+    Za izradu vektorske grafike korišten je program <strong>Inkscape</strong>.
+    Kao polazna točka korištena je fotografija bagera, koja je poslužila kao podloga
+    za izradu vektorskog oblika.
+  </p>
+  <p>
+    Fotografija je uvezena u projekt i smještena u donji sloj, uz smanjenu neprozirnost,
+    kako bi se lakše pratio obris tijekom rada. Obris bagera izrađen je ručno pomoću
+    <strong>Bezier (Pen) alata</strong>, pri čemu su dodavane i prilagođavane točke
+    kako bi se dobio što jednostavniji i čišći oblik.
+  </p>
+  <p>
+    Dobiveni obris korišten je kao maska (clip), tako da se ispuna i pozadina prikazuju
+    samo unutar oblika bagera. Na kraju je grafika izvezena u <strong>PNG</strong> format
+    za korištenje na web stranici, dok je izvorna datoteka spremljena u
+    <strong>SVG</strong> formatu.
+  </p>
+</div>
+
+  </div>
+</section>
+
+  <section id="zvuk" class="section">
+  <div class="container">
+
+    <h2>Zvuk – Audacity</h2>
+
+    <p>
+      Audio zapis izrađen je u programu <strong>Audacity</strong> kao primjer
+      obrade zvuka u sklopu multimedijskog projekta.
+    </p>
+
+    <audio controls>
+      <source src="grabikop_audio.aup.mp3" type="audio/mpeg">
+     
+    </audio>
+
+    <p class="audio-description">
+      Snimljen je osnovni glasovni zapis koji je zatim dodatno obrađen.
+      U početnoj fazi korišten je alat <em>Noise Reduction</em> za uklanjanje  
+      pozadinskog šuma te je izvršena normalizacija glasnoće kako bi zvuk bio ujednačen.
+      Nakon toga dodana je lagana pozadinska glazba koja ne ometa glavni sadržaj.
+      Na početku i kraju audio zapisa primijenjeni su efekti
+      <em>Fade In</em> i <em>Fade Out</em> kako bi prijelazi bili mekši i prirodniji.
+      Završna verzija audio zapisa izvezena je u MP3 format, optimiziran za web prikaz.
+    </p>
+
+  </div>
+</section>
+
+<section id="video" class="section">
+  <div class="container">
+    <h2>Video – OBS & DaVinci Resolve</h2>
+ 
+    <video controls width="100%">
+      <source src="grabunda_andrea_obsDavinci.mp4" type="video/mp4">
+    </video>
+
+     <p>
+      Video prilog izrađen je kao dio projektnog zadatka iz kolegija
+      Multimedijalni sustavi.
+      Snimka prikazuje rad na stroju u sklopu mog obrta za iskope i pripremu terena Grabikop.
+     </p>
+
+     <p>
+      U sklopu multimedijskog projekta izrađen je video zapis koji kombinira
+      snimku zaslona računala i video snimku rada bagera na terenu. Za snimanje
+      zaslona korišten je program <strong>OBS Studio</strong>, dok je video
+      bagera u radu snimljen <strong>mobilnim uređajem</strong>. Svi snimljeni
+      materijali objedinjeni su i obrađeni u programu
+      <strong>DaVinci Resolve</strong>.
+     </p>
+
+     <p>
+      Snimanje u OBS Studio izvedeno je korištenjem opcije
+      <em>Display Capture</em> za snimanje radne površine računala, uz
+      istovremeno snimanje zvuka sustava i mikrofona. Video je snimljen u
+      <strong>Full HD (1920×1080)</strong> rezoluciji pri
+      30 fps.
+     </p>
+     
+     <p>
+      Video snimka bagera u radu, snimljena mobilnim uređajem, uvezena je u
+      DaVinci Resolve te spojena s OBS snimkom unutar timeline-a. U programu
+      je napravljena osnovna montaža, uključujući rezanje kadrova, dodavanje
+      uvodnog naslova i prilagodbu trajanja videa.
+     </p>
+
+      <p>
+      U DaVinci Resolveu korišten je pregled <em>timeline</em>-a za kontrolu prijelaza i sinkronizacije slike i zvuka
+      prije završnog izvoza.
+     </p>
+
+     <p>
+      Zvuk je dodatno prilagođen kako bi glasnoća bila ujednačena i jasno čujna. Tijekom obrade nije korištena dodatna
+      pozadinska glazba kako bi naglasak ostao na autentičnom zvuku rada stroja i govora.
+     </p>
+
+     <p>
+      Zvuk je dodatno prilagođen kako bi glasnoća bila ujednačena i jasno
+      čujna. Završni video izvezen je u <strong>MP4 formatu (H.264 codec)</strong>,
+      što omogućuje jednostavnu web objavu i online predaju.
+     </p>
+     <p class="muted">
+      Video trajanje: 2 minute i 48 sekundi
+    </p>
+  </div>
+</section>
+
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Grabikop. Sva prava pridržana.</p>
+      <p class="muted">Statični projekt (HTML + CSS).</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
